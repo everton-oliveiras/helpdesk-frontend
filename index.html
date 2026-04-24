@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Helpdesk</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1>🖥️ Painel do Helpdesk</h1>
+    
+    <div style="background-color: #f0f0f0; padding: 15px; margin-bottom: 20px;">
+        <h3>Abrir Novo Chamado</h3>
+        <input type="text" id="input-titulo" placeholder="O que está acontecendo?">
+        <input type="number" id="input-prioridade" placeholder="Prioridade (1 a 10)">
+        <button id="btn-salvar">Salvar Chamado</button>
+    </div>
+
+    <button id="btn-carregar">Carregar Chamados</button>
+
+    <hr>
+
+    <div id="area-chamados">
+        <p>Clique no botão para buscar os dados no Backend.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

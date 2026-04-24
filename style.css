@@ -1,0 +1,21 @@
+body {
+    background-color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.chamado {
+    background-color: rgb(253, 253, 249);
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+.resolvido {
+    border-left: 5px solid green;
+}
+
+.aberto {
+    border-left: 5px solid red;
+}
